@@ -14,7 +14,7 @@ End-to-end analytics pipeline demonstrating structured data ingestion, cleaning,
 
 ### 3️⃣ Network vulnerability for risk-based surveillance (R / igraph)
 Network-based analysis of movement systems to identify critical nodes, assess system robustness, and translate network metrics into operational surveillance recommendations.  
-🔗 https://github.com/anninhactrbc/project-3-network-vulnerability
+🔗 https://github.com/anninhactrbc/Project-3-network-vulnerability-analysis.git
 
 ## Tools & methods
 R · Quarto · Spatial analysis · Network analysis · Surveillance systems · Reproducible workflows
